@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Restaurant Landing Page</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header">
+    <div class="nav">
+      <div class="hamburger" id="hamburger" aria-label="Toggle Menu"><i class="fa-solid fa-bars"></i></div>
+      <a class="brand" href="#home">
+        <img src="mhab (2).jpg" alt="Logo">
+        <div>
+          <div class="title">Steak & Kabab House</div>
+          <small style="opacity:.8">أشهى الاستيك والكباب</small>
+        </div>
+      </a>
+      <nav style="margin-inline-start:auto">
+        <ul id="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn outline" href="#contact">Reserve Now</a>
+      <a class="btn outline" href="#" id="darkModeToggle" style="margin-inline-start:10px">
+      🌙  
+</a>
+    </div>
+  </header>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="content">
+      <div class="text fade-in">
+        <span class="tag"><i class="fa-solid fa-star"></i> عروض اليوم</span>
+        <h1>تجربة طعام لا تُنسى — استمتع بأجود قطع الاستيك والكباب المشوي</h1>
+        <p>مكوّنات طازجة، وصفات خاصة، وخدمة سريعة. احجز طاولتك الآن أو اطّلع على قائمتنا المتنوعة.</p>
+        <div class="cta">
+          <a class="btn" href="#menu">View Menu</a>
+          <a class="btn outline" href="#contact">احجز الآن</a>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <img class="hover-zoom" src="images (1).jpg" alt="Steak dish">
+        <div style="display:flex; align-items:center; justify-content:space-between">
+          <b>طبق اليوم: ريب آي ستيك</b>
+          <span class="price">299 EGP</span>
+        </div>
+        <small class="muted">يُقدّم مع صوص منزلي وخضار مشوية</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="why">
+    <div class="container">
+      <div class="section-header">
+        <h2>لماذا تختارنا؟</h2>
+        <span class="muted">جودة ثابتة، طعم أصيل، وتجربة فريدة</span>
+      </div>
+      <div class="grid">
+        <div class="feature fade-in">
+          <i class="fa-solid fa-leaf"></i>
+          <h3>مكونات طازجة</h3>
+          <p>نختار أفضل المكونات يوميًا لضمان أعلى جودة.</p>
+        </div>
+        <div class="feature fade-in">
+          <i class="fas fa-mortar-pestle"></i>
+
+          <!-- <i class="fa-solid fa-flame"></i> -->
+          <h3>وصفات خاصة</h3>
+          <p>بهارات وتتبيلات سرّية بطابع شرقي.</p>
+        </div>
+        <div class="feature fade-in">
+          <i class="fa-solid fa-truck-fast"></i>
+          <h3>تسليم سريع</h3>
+          <p>اطلب وسيصل طعامك ساخنًا في الوقت المناسب.</p>
+        </div>
+        <div class="feature fade-in">
+          <i class="fa-solid fa-medal"></i>
+          <h3>خدمة ممتازة</h3>
+          <p>فريق ودود يعتني بك من الدخول حتى المغادرة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu">
+    <div class="container">
+      <div class="section-header">
+        <h2>القائمة</h2>
+        <div class="filters">
+          <button class="chip active" data-filter="all">الكل</button>
+          <button class="chip" data-filter="main">Main</button>
+          <button class="chip" data-filter="drinks">Drinks</button>
+          <button class="chip" data-filter="desserts">Desserts</button>
+        </div>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- Main -->
+        <div class="item fade-in" data-category="main">
+          <img src="kabab (2).jpg" alt="Kebab">
+          <div class="info">
+            <div><b>كباب مشوي</b><br><small class="muted">200 جم لحم بقري</small></div>
+            <div class="price">179 EGP</div>
+          </div>
+        </div>
+        <div class="item fade-in" data-category="main">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop" alt="Steak">
+          <div class="info">
+            <div><b>ستيك تندرلوين</b><br><small class="muted">متوسط التسوية</small></div>
+            <div class="price">329 EGP</div>
+          </div>
+        </div>
+        <div class="item fade-in" data-category="main">
+          <img src="Filet Mignon (2).jpg" alt="Steak">
+          <div class="info">
+            <div><b>ستيك فيليه مينيون</b><br><small class="muted"> الاقل دهونا بين انواع الستيك</small></div>
+            <div class="price">369 EGP</div>
+          </div>
+        </div>
+        <div class="item fade-in" data-category="main">
+          <img src="brgar (2).jpg" alt="Burger">
+          <div class="info">
+            <div><b>برجر لحم</b><br><small class="muted">جبنة شيدر مزدوجة</small></div>
+            <div class="price">149 EGP</div>
+          </div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="item fade-in" data-category="drinks">
+          <img src="Lemonade (2).jpg" alt="Lemonade">
+          <div class="info">
+            <div><b>ليمون بالنعناع</b><br><small class="muted">مُنعِش</small></div>
+            <div class="price">55 EGP</div>
+          </div>
+        </div>
+        <div class="item fade-in" data-category="drinks">
+          <img src="koffee (2).jpg" alt="Iced Coffee">
+          <div class="info">
+            <div><b>آيس كوفي</b><br><small class="muted">بن محمّص</small></div>
+            <div class="price">65 EGP</div>
+          </div>
+        </div>
+         <div class="item fade-in" data-category="drinks">
+          <img src="Orange (2).jpg" alt="Iced Coffee">
+          <div class="info">
+            <div><b> عصير البرتقال</b><br><small class="muted"> مع النعناع</small></div>
+            <div class="price">45 EGP</div>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="item fade-in" data-category="desserts">
+          <img src="tshes (2).jpg" alt="Cheesecake">
+          <div class="info">
+            <div><b>تشيزكيك توت</b><br><small class="muted">صوص بيري</small></div>
+            <div class="price">89 EGP</div>
+          </div>
+        </div>
+        <div class="item fade-in" data-category="desserts">
+          <img src="موس شوكولاتة (2).jpg" alt="Chocolate Mousse">
+          <div class="info">
+            <div><b>موس شوكولاتة</b><br><small class="muted">كاكاو فاخر</small></div>
+            <div class="price">79 EGP</div>
+          </div>
+        </div>
+        <div class="item fade-in" data-category="desserts">
+          <img src="بقلاوة (2).jpg" alt="Baklava">
+          <div class="info">
+            <div><b>بقلاوة</b><br><small class="muted">مكسرات طازجة</small></div>
+            <div class="price">69 EGP</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Offers -->
+  <section class="offers" id="offers">
+    <div class="container">
+      <div class="section-header">
+        <h2>عروض خاصة</h2>
+        <span class="muted">لا تفوّت التخفيض قبل انتهاء الوقت</span>
+      </div>
+
+      <div class="offer-card fade-in">
+        <img src="https://images.unsplash.com/photo-1615719413546-198b25453f85?q=80&w=1400&auto=format&fit=crop" alt="Special offer">
+        <div class="offer-content">
+          <h3 style="margin:0 0 8px; font-family:Poppins, sans-serif">عرض التوفير: وجبة استيك + مشروب</h3>
+          <p class="muted" style="margin:0 0 10px">خصم <b style="color:var(--primary)">30%</b> على الوجبة المميزة طوال فترة العرض.</p>
+          <div class="countdown" id="countdown">
+            <div class="count"><b id="d">00</b>أيام</div>
+            <div class="count"><b id="h">00</b>ساعات</div>
+            <div class="count"><b id="m">00</b>دقائق</div>
+            <div class="count"><b id="s">00</b>ثوانٍ</div>
+          </div>
+          <button class="btn">احجز العرض الآن</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+   <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <h2>آراء العملاء</h2>
+        <span class="muted">رضاكم أولويتنا</span>
+      </div>
+
+      <div class="slider fade-in" id="slider">
+        <div class="slides" id="slides">
+          <div class="testi">
+            <img src="صورة (2).jpg" alt="client">
+            <div>
+              <div class="name">سارة محمد</div>
+              <p>أفضل ستيك جربته! التتبيلة رهيبة والخدمة سريعة جدًا.</p>
+            </div>
+          </div>
+          <div class="testi">
+            <img src="شاب (2).jpg" alt="client">
+            <div>
+              <div class="name">أحمد علي</div>
+              <p>الكباب طري وطعمه أصيل، والمكان نظيف ومريح.</p>
+            </div>
+          </div>
+          <div class="testi">
+            <img src="شاب2 (2).jpg" alt="client">
+            <div>
+              <div class="name">انس محمد</div>
+              <p>العروض ممتازة والأسعار مناسبة مقارنة بالجودة.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section> 
+
+  <!-- Contact & Reservation -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>التواصل والحجز</h2>
+        <span class="muted">نرحّب بكم دائمًا</span>
+      </div>
+
+      <div class="contact-grid">
+        <form id="reserveForm" class="fade-in">
+          <div class="field">
+            <label for="name">الاسم</label>
+            <input id="name" name="name" type="text" placeholder="اكتب اسمك" required/>
+          </div>
+          <div class="field">
+            <label for="phone">الهاتف</label>
+            <input id="phone" name="phone" type="tel" placeholder="01xxxxxxxxx" required/>
+          </div>
+          <div class="field">
+            <label for="date">التاريخ</label>
+            <input id="date" name="date" type="date" required/>
+          </div>
+          <div class="field">
+            <label for="people">عدد الأفراد</label>
+            <select id="people" name="people" required>
+              <option value="" disabled selected>اختر العدد</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8</option>
+            </select>
+          </div>
+          <button class="btn" type="submit">Reserve</button>
+          <small class="muted">سنقوم بالتواصل لتأكيد الحجز.</small>
+        </form>
+
+        <iframe class="map fade-in"
+          loading="lazy" allowfullscreen
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110570.04708078658!2d31.1884239!3d30.0595581!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145840c5b6f9a3bf%3A0x90c8a9a6b0e6c2a2!2z2YXYsdmD2LIg2KfZhNmF2KfZhtmKINin2YTYrNin2YTYqNmK2Kkg2KfZhNin2YTZg9iq2Yog2KfZhNi52KfYryDYp9mE2K_ZiNio2KfZhiDYp9mE2YXYrdin2YTZitip!5e0!3m2!1sar!2seg!4v1700000000000">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <section class="container" style="padding:40px 18px">
+      <div class="footer-grid">
+        <div>
+          <h4>عن المطعم</h4>
+          <p class="muted">مطعم متخصص في الاستيك والكباب المشوي، نُقدّم جودة عالية بطابع شرقي مميز.</p>
+          <div class="social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>روابط سريعة</h4>
+          <ul style="list-style:none; padding:0; margin:0; display:grid; gap:6px">
+            <li><a href="#home" style="color:#fff; text-decoration:none">الرئيسية</a></li>
+            <li><a href="#menu" style="color:#fff; text-decoration:none">القائمة</a></li>
+            <li><a href="#offers" style="color:#fff; text-decoration:none">العروض</a></li>
+            <li><a href="#contact" style="color:#fff; text-decoration:none">الحجز</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ساعات العمل</h4>
+          <p class="muted" style="margin:0">يومياً 12م – 12ص</p>
+          <p class="muted" style="margin:0">الجمعة 2م – 1ص</p>
+        </div>
+        <div>
+          <h4>تواصل</h4>
+          <p class="muted" style="margin:0">القاهرة، مصر</p>
+          <p class="muted" style="margin:0">الهاتف: 0100 000 0000</p>
+          <p class="muted" style="margin:0">البريد: hello@steakkabab.eg</p>
+        </div>
+      </div>
+      <div class="copyright">© <span id="year"></span> Steak & Kabab House. جميع الحقوق محفوظة.</div>
+    </section>
+  </footer>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
